@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rafael Autofill</title>
+<style>
+body{font-family:system-ui,Arial;margin:12px;width:320px;}
+label{display:block;font-size:12px;margin:8px 0 4px;}
+input{width:100%;padding:8px;box-sizing:border-box;}
+.row{display:flex;gap:8px;}
+.row>div{flex:1;}
+button{width:100%;padding:10px;margin-top:10px;cursor:pointer;}
+small{color:#555;display:block;margin-top:6px;}
+</style>
+</head>
+<body>
+<div class="row">
+  <div>
+    <label>שם פרטי</label>
+    <input id="firstName" />
+  </div>
+  <div>
+    <label>שם משפחה</label>
+    <input id="lastName" />
+  </div>
+</div>
+
+<label>תעודת זהות</label>
+<input id="id" />
+
+<label>אימייל</label>
+<input id="email" type="email"/>
+
+<label>טלפון</label>
+<input id="phone" />
+
+<label>קורות חיים</label>
+<input id="cvFile" type="file" accept=".pdf,.doc,.docx"/>
+<small id="cvStatus"></small>
+
+<button id="save">שמור</button>
+<button id="fillNow">מלא עכשיו</button>
+<div id="status"></div>
+
+<script src="popup.js"></script>
+</body>
+</html>

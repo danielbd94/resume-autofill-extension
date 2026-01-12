@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Rafael Form Autofill",
+  "version": "2.1.1",
+  "description": "One-click autofill + CV upload for the Rafael careers form (with phone support).",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "storage",
+    "unlimitedStorage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "Rafael Autofill",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "<all_urls>"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}
